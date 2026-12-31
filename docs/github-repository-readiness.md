@@ -7,6 +7,7 @@ Installing a skill does not create a GitHub account, authorize a connector, crea
 | Skill | GitHub requirement | Repository requirement |
 | --- | --- | --- |
 | GitHub Issue to Draft PR | Required | An existing accessible destination repository with issues and pull requests enabled |
+| Unreal Web Game Development | Conditional for implementation delivery | Planning and read-only diagnosis do not require GitHub; approved implementation needs an existing authorized repository with branches and PRs enabled and Jira access if selected. |
 | Maintain Knowledge Graph | Conditional for repository-backed storage | Local/file-based graphs require no repository; verify chosen destination permissions and classification before any save/publication |
 | Scaffold Personal Dashboard Site | Conditional for repository-backed delivery | Local projects and Claude Artifacts need no GitHub repository; verify selected host capabilities separately |
 | Develop Creative Worlds | Conditional | Conversational and portable worldbuilding need no repository; repository-backed memorialization may use an existing repository or separately authorized new repository |
