@@ -17,7 +17,8 @@ agent-skills/
 │   ├── bootstrap-multiplayer-game-server/
 │   ├── develop-c4-architecture/
 │   ├── github-issue-to-draft-pr/
-│   └── manage-coding-agent-harness/
+│   ├── manage-coding-agent-harness/
+│   └── unreal-web-game-development/
 ├── product/
 │   ├── README.md
 │   ├── develop-go-to-market-strategy/
@@ -52,6 +53,7 @@ Each leaf directory is a self-contained skill. Install only the skill directorie
 | [Develop C4 Architecture](engineering/develop-c4-architecture/) | Engineering | Develops and validates evidence-backed C4 models from ideas, requirements, repositories, existing diagrams, and proposed changes. |
 | [GitHub Issue to Draft PR](engineering/github-issue-to-draft-pr/) | Engineering | Creates a GitHub issue and plan, pauses for approval, and only then creates the branch and implements the approved work as a linked draft pull request. |
 | [Manage Coding-Agent Harness](engineering/manage-coding-agent-harness/) | Engineering | Creates and manages technology-neutral coding-agent harnesses for existing repositories or greenfield projects described by a PRD. |
+| [Unreal Web Game Development](engineering/unreal-web-game-development/) | Engineering | Develops hardware-aware Unreal games with collaborative Jira planning, live Editor/MCP previews, desktop/mobile web validation, living harnesses, and scoped draft PRs. |
 | [Maintain Knowledge Graph](productivity/maintain-knowledge-graph/) | Productivity | Creates and maintains portable classified graphs, privacy-gated storage, public/private exports and offline viewers across Claude, ChatGPT/Codex and capable assistants. |
 | [Scaffold Personal Dashboard Site](productivity/scaffold-personal-dashboard-site/) | Productivity | Designs, scaffolds, or extends modular personal dashboards for GPT Sites, Claude Code, and Claude Artifacts while verifying source feasibility and preserving publication boundaries. |
 | [Develop Go-to-Market Strategy](product/develop-go-to-market-strategy/) | Product | Develops evidence-based segmentation, positioning, offers, motions, channels, launch plans, experiments, and measurable GTM priorities. |
@@ -72,6 +74,7 @@ flowchart TD
     D["Prepare Product for Engineering<br/>Govern and verify handoff"]
     E["Develop C4 Architecture<br/>Model systems and decisions"]
     H["Bootstrap Multiplayer Game Server<br/>Establish authoritative game foundation"]
+    J["Unreal Web Game Development<br/>Hardware-aware Editor and web delivery"]
     F["Manage Coding-Agent Harness<br/>Establish standards and guidance"]
     G["GitHub Issue to Draft PR<br/>Implement approved increments"]
 
@@ -85,6 +88,10 @@ flowchart TD
     C -.->|Session-game foundation| H
     E -.->|Approved architecture| H
     H -.->|Repository guidance| F
+    C -.->|Optional game requirements| J
+    F -.->|Reusable harness| J
+    H -.->|If session multiplayer is needed| J
+    J -.->|Test and delivery evidence| C
     C -->|Direct path| F
     D --> F
     E -.->|Approved architecture artifacts| F
@@ -101,6 +108,7 @@ flowchart TD
 | Optional pre-engineering governance | [Prepare Product for Engineering](product/prepare-product-for-engineering/) | Runs missing GTM or PRD work, reuses approved artifacts, and produces evidence, readiness, and controlled-handoff records. |
 | Optional architecture modeling | [Develop C4 Architecture](engineering/develop-c4-architecture/) | Produces evidence-backed current or proposed C4 models, decision records, and explicit unknowns. |
 | Multiplayer foundation | [Bootstrap Multiplayer Game Server](engineering/bootstrap-multiplayer-game-server/) | Defines or scaffolds authoritative sessions, commands, projections, persistence, bounded generation, and migration-compatible contracts. |
+| Optional Unreal game delivery | [Unreal Web Game Development](engineering/unreal-web-game-development/) | Collaborative backlog, private environment profile, actual Editor previews and browser testing, one approved draft PR per slice. |
 | Engineering readiness | [Manage Coding-Agent Harness](engineering/manage-coding-agent-harness/) | Stack decisions, architecture guidance, standards, repository instructions, and validation requirements. |
 | Incremental delivery | [GitHub Issue to Draft PR](engineering/github-issue-to-draft-pr/) | Issue and plan approval followed by branch creation, implementation, validation, and a linked draft pull request. |
 | Launch and learning | [Develop Go-to-Market Strategy](product/develop-go-to-market-strategy/) and [Develop Product Requirements](product/develop-product-requirements/) | Launch experiments and evidence translated into strategy or requirement changes. |
@@ -139,6 +147,7 @@ Not every skill requires GitHub. Some can return documents or portable artifacts
 | Develop Creative Worlds | Only for repository-backed memorialization or maintenance | No repository required for conversational or document-based worldbuilding; an existing or separately authorized new repository may be used |
 | Produce Reference-Driven Video | No | No repository required unless production artifacts are stored or delivered through one |
 | GitHub Issue to Draft PR | Yes | Existing destination repository required |
+| Unreal Web Game Development | Only for approved repository-backed implementation | Planning/diagnosis can be local; implementation delivery requires authorized GitHub repository and, if chosen, Jira access |
 | Manage Coding-Agent Harness | Only for repository-backed modes | No repository required for greenfield Bootstrap |
 | Maintain Knowledge Graph | Only for repository-backed storage | No repository required for local or portable graph work; verify the chosen destination and audience before saving |
 | Scaffold Personal Dashboard Site | Only for repository-backed Scaffold or Extend work | No repository required for Blueprint or Claude Artifacts; Claude Code uses local project files; publication requires the selected host and authorization |

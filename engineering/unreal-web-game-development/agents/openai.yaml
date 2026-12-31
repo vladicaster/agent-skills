@@ -1,0 +1,14 @@
+interface:
+  display_name: Unreal Web Game Development
+  short_description: Build hardware-aware Unreal games for browsers
+  default_prompt: Use $unreal-web-game-development to build and preview an Unreal
+    game for desktop and mobile web.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
